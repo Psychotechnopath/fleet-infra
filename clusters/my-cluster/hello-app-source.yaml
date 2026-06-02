@@ -1,0 +1,10 @@
+apiVersion: source.toolkit.fluxcd.io/v1
+kind: GitRepository
+metadata:
+  name: hello-app
+  namespace: flux-system
+spec:
+  interval: 1m
+  url: https://github.com/psychotechnopath/flux-demo-app
+  ref:
+    branch: main
