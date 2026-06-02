@@ -13,4 +13,4 @@ spec:
   sourceRef:
     kind: GitRepository
     name: hello-app
-  targetNamespace: hello-app
+  targetNamespace: default
